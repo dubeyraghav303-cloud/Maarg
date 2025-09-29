@@ -1,0 +1,1169 @@
+{
+  "best": {
+    "val_loss": Infinity,
+    "config": {
+      "hidden": 128,
+      "layers": 2,
+      "dropout": 0.1,
+      "lr": 0.001,
+      "batch_size": 64,
+      "lookback": 96,
+      "horizon": 96
+    }
+  },
+  "results": [
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 64,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 1,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.0,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.001,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 64,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 32
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 64
+      },
+      "val_loss": Infinity
+    },
+    {
+      "config": {
+        "hidden": 128,
+        "layers": 2,
+        "dropout": 0.1,
+        "lr": 0.0005,
+        "batch_size": 64,
+        "lookback": 96,
+        "horizon": 96
+      },
+      "val_loss": Infinity
+    }
+  ],
+  "model": "transformer"
+}

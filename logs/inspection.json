@@ -1,0 +1,121 @@
+{
+  "files": [
+    {
+      "path": "/Users/raghavdubey/Desktop/GNSS/DATA_GEO_Train.csv",
+      "encoding": "utf-8",
+      "n_rows": 142,
+      "columns": [
+        "utc_time",
+        "x_error (m)",
+        "y_error (m)",
+        "z_error (m)",
+        "satclockerror (m)"
+      ],
+      "head": [
+        {
+          "utc_time": "9/1/2025 6:00",
+          "x_error (m)": 5.333443295,
+          "y_error (m)": 4.530495398,
+          "z_error (m)": -2.600099377,
+          "satclockerror (m)": 1.280427199
+        },
+        {
+          "utc_time": "9/1/2025 8:00",
+          "x_error (m)": 0.222901016,
+          "y_error (m)": 0.177055545,
+          "z_error (m)": -0.008266572,
+          "satclockerror (m)": -3.609894102
+        },
+        {
+          "utc_time": "9/1/2025 10:00",
+          "x_error (m)": 0.542796493,
+          "y_error (m)": 1.124622118,
+          "z_error (m)": 6.286750954,
+          "satclockerror (m)": -0.419838532
+        }
+      ],
+      "timestamp_range": {
+        "min": "2025-09-01T06:00:00+00:00",
+        "max": "2025-09-07T23:41:00+00:00"
+      }
+    },
+    {
+      "path": "/Users/raghavdubey/Desktop/GNSS/DATA_MEO_Train.csv",
+      "encoding": "utf-8",
+      "n_rows": 90,
+      "columns": [
+        "utc_time",
+        "x_error (m)",
+        "y_error  (m)",
+        "z_error (m)",
+        "satclockerror (m)"
+      ],
+      "head": [
+        {
+          "utc_time": "9/1/2025 14:00",
+          "x_error (m)": -0.765883333,
+          "y_error  (m)": 0.671543743,
+          "z_error (m)": 0.434251402,
+          "satclockerror (m)": -0.183988567
+        },
+        {
+          "utc_time": "9/1/2025 15:00",
+          "x_error (m)": -0.568186091,
+          "y_error  (m)": 0.392190874,
+          "z_error (m)": 0.63784356,
+          "satclockerror (m)": -0.159422194
+        },
+        {
+          "utc_time": "9/1/2025 16:00",
+          "x_error (m)": -0.535862128,
+          "y_error  (m)": 0.17431926,
+          "z_error (m)": 0.723322887,
+          "satclockerror (m)": 0.035761103
+        }
+      ],
+      "timestamp_range": {
+        "min": "2025-09-01T14:00:00+00:00",
+        "max": "2025-09-07T16:00:00+00:00"
+      }
+    },
+    {
+      "path": "/Users/raghavdubey/Desktop/GNSS/DATA_MEO_Train2.csv",
+      "encoding": "utf-8",
+      "n_rows": 244,
+      "columns": [
+        "utc_time",
+        "x_error (m)",
+        "y_error (m)",
+        "z_error (m)",
+        "satclockerror (m)"
+      ],
+      "head": [
+        {
+          "utc_time": "9/3/2025 10:11",
+          "x_error (m)": -0.026799934,
+          "y_error (m)": 0.073631655,
+          "z_error (m)": 0.078432899,
+          "satclockerror (m)": 0.008539498
+        },
+        {
+          "utc_time": "9/3/2025 10:21",
+          "x_error (m)": -0.085093127,
+          "y_error (m)": 0.038818173,
+          "z_error (m)": 0.082895838,
+          "satclockerror (m)": -0.006356499
+        },
+        {
+          "utc_time": "9/3/2025 10:31",
+          "x_error (m)": -0.098011992,
+          "y_error (m)": 0.039264336,
+          "z_error (m)": 0.114348378,
+          "satclockerror (m)": 0.01109373
+        }
+      ],
+      "timestamp_range": {
+        "min": "2025-09-03T10:11:00+00:00",
+        "max": "2025-09-09T11:41:00+00:00"
+      }
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+model,horizon_min,MAE,RMSE
+ETS,15,,
+ETS,30,,
+ETS,60,,
+ETS,120,,
+ETS,1440,,
